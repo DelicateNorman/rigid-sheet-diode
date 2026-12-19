@@ -1,0 +1,12 @@
+quartic: 4 intervals, minimum transformed coefficient 17/256
+small sheets: 11 positive coefficients, smallest 31509462441832563093433396399/20480000000000000000000000000000
+in ascending order 0.0015385 0.6810475 3.9030592 9.9693987 14.4948086 13.118947 7.7835691 3.2154123 0.9903813 0.2133567 0.0212295
+large sheets: endpoints 23/50 23/50 slack exceeds 106205 / 10^7
+large sheets: endpoints 23/50 3/4 slack exceeds 13490 / 10^7
+unrestricted slope 1.177030733628778 offset 1.114786930780407
+sheets 3 substeps 128 launch field lower bound 64581/1048576 excess 1/10 strictly feasible only
+sheets 15 substeps 128 launch field lower bound 1266211/10485760 excess 9/125 strictly feasible only
+sheets 2 substeps 128 launch field lower bound None excess 16/15 inconclusive
+sheets 3 substeps 64 launch field lower bound None excess 9/4 inconclusive
+sheets 3 substeps 1 launch field lower bound None excess 1/10 inconclusive
+PASS: exact barrier inequalities and block acceptance/rejection tests

@@ -1,0 +1,20 @@
+4096 direct comparisons, max charge, slope, minimum slack 0.48 1.0 1.54909e-05
+4096 direct comparisons, max charge, slope, minimum slack 0.75 1.177031 0.0075329996
+one large then small: unit-slope test residual -0.08882438369691564
+test block launch margins [0.08333333 0.06287436 0.30636328]
+premature second launch -0.07889351361490249
+event vs direct 4 3.608e-16
+event vs direct 7 9.972e-12
+event vs direct 16 9.405e-12
+event vs direct 34 4.109e-11
+equal sheet 0.75 late ratio 0.9025629319
+equal sheet 0.5 late ratio 0.8259882763
+equal sheet 0.25 late ratio 0.9549779886
+equal sheet 0.125 late ratio 0.9885182287
+equal sheet 0.0625 late ratio 0.9971003139
+equal sheet 0.03125 late ratio 0.999270143
+180 repeated size patterns, highest late ratio and pattern 0.997421231 [0.0675938  0.08729484]
+fluid time steps per transit, phase at 6, final slope 64 0.5344146645 0.9998778515
+fluid time steps per transit, phase at 6, final slope 128 0.5349402826 0.9999694073
+fluid time steps per transit, phase at 6, final slope 256 0.5350717027 0.9999922943
+fluid time steps per transit, phase at 6, final slope 512 0.5351045546 0.9999980156
